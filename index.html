@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cancer Awareness & Support</title>
+  <style>
+    /* Global Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Header Section */
+    header {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1584467735815-f778f274e64d') center/cover no-repeat;
+      color: #fff;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+    }
+
+    /* About Section */
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about {
+      text-align: center;
+      padding: 40px 0;
+    }
+
+    .about h2 {
+      color: #d63384;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .about p {
+      font-size: 1.05rem;
+      max-width: 800px;
+      margin: auto;
+      color: #555;
+    }
+
+    /* Quotes Section */
+    .quotes {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .quote-box {
+      background: #fff0f5;
+      padding: 25px 20px;
+      border-radius: 12px;
+      margin: 30px auto;
+      max-width: 700px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .quote-box:hover {
+      transform: scale(1.02);
+    }
+
+    .quote-box p {
+      font-style: italic;
+      font-size: 1.1rem;
+    }
+
+    .quote-box h4 {
+      margin-top: 10px;
+      color: #d63384;
+      font-weight: 600;
+    }
+
+    /* Contact Form */
+    .contact {
+      background: #f8f9fa;
+      border-radius: 10px;
+      padding: 30px 25px;
+      margin-top: 50px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #d63384;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    form input,
+    form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      width: 100%;
+      transition: border-color 0.3s;
+    }
+
+    form input:focus,
+    form textarea:focus {
+      border-color: #d63384;
+      outline: none;
+    }
+
+    textarea {
+      grid-column: 1 / 3;
+      resize: none;
+    }
+
+    button {
+      grid-column: 1 / 3;
+      background: #d63384;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #b52d71;
+    }
+
+    /* Footer */
+    footer {
+      background: #d63384;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 900px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      form {
+        grid-template-columns: 1fr;
+      }
+
+      textarea,
+      button {
+        grid-column: 1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header {
+        height: 70vh;
+        padding: 0 15px;
+      }
+
+      .about h2 {
+        font-size: 1.6rem;
+      }
+
+      .quote-box {
+        padding: 20px;
+        margin: 20px 10px;
+      }
+
+      .contact {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cancer Awareness & Support</h1>
+    <p>Together we can spread hope, love, and strength to those fighting cancer.</p>
+  </header>
+
+  <section class="about">
+    <h2>About the Initiative</h2>
+    <p>
+      Our mission is to raise awareness about cancer prevention, early detection, and patient support.
+      Join us in creating a community of care and compassion for everyone affected by cancer.
+    </p>
+
+    <div class="quotes">
+      <h2>💬 Inspirational Quote</h2>
+      <div class="quote-box" id="quoteBox">
+        <p>Loading quote...</p>
+      </div>
+    </div>
+
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Cancer Awareness & Support | Together We Fight
+  </footer>
+
+  <script>
+    async function fetchQuote() {
+      try {
+        const res = await fetch("https://api.quotable.io/random", {
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!res.ok) throw new Error("Network response was not ok");
+        const data = await res.json();
+        document.getElementById("quoteBox").innerHTML = `
+          <p>"${data.content}"</p>
+          <h4>- ${data.author}</h4>
+        `;
+      } catch (err) {
+        // fallback quote if API fails
+        document.getElementById("quoteBox").innerHTML = `
+          <p>"Hope is being able to see that there is light despite all of the darkness."</p>
+          <h4>- Desmond Tutu</h4>
+        `;
+      }
+    }
+
+    fetchQuote();
+    setInterval(fetchQuote, 30000);
+  </script>
+</body>
+</html>
